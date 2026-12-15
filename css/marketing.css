@@ -1,0 +1,59 @@
+/* Panel NOVUM v0.5 – marketing */
+
+/* Wspólne drobiazgi */
+.lang { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .02em; border: 1.5px solid var(--navy); color: var(--navy); border-radius: 6px; padding: 0 5px; line-height: 16px; background: #fff; }
+.chan { display: inline-block; font-size: 11px; font-weight: 600; background: var(--cream); border-radius: 999px; padding: 1px 8px; margin: 1px 0; white-space: nowrap; }
+.cchecks .chk:has(input:checked) { background: var(--cream); border-color: var(--gold); }
+.fg .cchecks label.chk { flex-direction: row; align-items: center; gap: 6px; font-size: 12px; padding: 0 12px; }
+
+/* Zlecenia: obciążenie osób nad tablicą */
+.mloads { display: flex; flex-wrap: wrap; gap: 10px; }
+.mload { display: inline-flex; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 6px 12px 6px 8px; }
+.mload > span:last-child { display: flex; flex-direction: column; font-size: 12.5px; line-height: 1.25; }
+.mload small { color: var(--muted); font-size: 11.5px; }
+.mdesc { font-weight: 500; margin-top: 6px; }
+
+/* Kampanie */
+.evcard.mk { cursor: pointer; border: 1.5px solid transparent; transition: border-color .12s, box-shadow .12s; }
+.evcard.mk:hover { border-color: var(--gold); box-shadow: 0 6px 18px rgba(36, 25, 93, .08); }
+.aud { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; font-size: 12px; color: var(--navy); }
+.aud > svg { color: var(--green); }
+.aud .lang { margin-left: 2px; }
+.enwarn { display: inline-flex; align-items: center; gap: 5px; font-size: 11.5px; font-weight: 600; color: #8A2A10; background: #FDE7E0; border-radius: 8px; padding: 2px 8px; align-self: flex-start; }
+.prepmini { display: flex; flex-direction: column; gap: 4px; }
+.prepmini .meter { margin-top: 2px; max-width: 320px; }
+.prevsel { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+.preprow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 8px 4px; border-bottom: 1px dashed var(--line); cursor: pointer; }
+.preprow:last-child { border-bottom: 0; }
+.preprow input { accent-color: var(--green); width: 16px; height: 16px; }
+.preprow > span:nth-child(2) { display: flex; flex-direction: column; font-size: 13px; min-width: 0; }
+.preprow small { color: var(--muted); font-size: 11.5px; }
+.topic-form { display: flex; gap: 8px; margin-bottom: 8px; }
+.topic-form .inp { flex: 1; min-width: 0; }
+.topics { list-style: none; margin: 0; padding: 0; }
+.topics li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+.topics li:last-child { border-bottom: 0; }
+.topics li > div { display: flex; flex-direction: column; font-size: 13px; min-width: 0; flex: 1 1 100%; }
+.topics li small { color: var(--muted); font-size: 11.5px; }
+.topics select { flex: 1; min-width: 0; }
+
+/* Okno wydarzenia: przygotowania */
+.preptbl td:first-child { width: 28px; }
+.preptbl input[type="checkbox"] { accent-color: var(--green); width: 16px; height: 16px; }
+.preptbl tr.pdone td:nth-child(2) b { text-decoration: line-through; color: var(--muted); font-weight: 600; }
+.fg.prepadd { grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr) minmax(0, 1fr) auto; align-items: end; background: var(--bg); padding: 12px; border-radius: 14px; margin: 10px 0 4px; }
+.fg.prepadd .mf { margin-top: 0; }
+
+/* Realizacje */
+.psteps.s4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.showbox { display: flex; gap: 10px; align-items: flex-start; background: var(--bg); border-radius: 14px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px; }
+.showbox > svg { color: var(--green); margin-top: 2px; flex-shrink: 0; }
+.showbox .grow { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.showbox small { color: var(--muted); }
+.showbox.hot { background: color-mix(in srgb, var(--lime) 18%, white); border: 1.5px solid var(--lime); }
+.showlinks { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 4px; }
+
+@media (max-width: 1100px) {
+  .fg.prepadd { grid-template-columns: 1fr 1fr; }
+  .prevsel { grid-template-columns: 1fr; }
+}
